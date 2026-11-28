@@ -1,1 +1,32 @@
+<?php
+ob_start();
+
+require_once __DIR__ . '/config/database.php';
+require_once __DIR__ . '/helpers/functions.php';
+
+// Daftar halaman yang dapat diakses
+$routes = [
+    'barang/list'   => __DIR__ . '/modules/barang/list.php',
+    'barang/tambah' => __DIR__ . '/modules/barang/tambah.php',
+    'barang/ubah'   => __DIR__ . '/modules/barang/ubah.php',
+    'barang/hapus'  => __DIR__ . '/modules/barang/hapus.php',
+];
+
+// Mengambil parameter halaman dari URL
+$page = $_GET['page'] ?? 'barang/list';
+
+// Memeriksa apakah halaman terdaftar
+if (!is_string($page) || !array_key_exists($page, $routes)) {
+    http_response_code(404);
+    $contentFile = __DIR__ . '/views/404.php';
+} else {
+    $contentFile = $routes[$page];
+}
+
+// Memanggil template dan halaman yang dipilih
+require_once __DIR__ . '/views/header.php';
+require $contentFile;
+require_once __DIR__ . '/views/footer.php';
+
+ob_end_flush();
 
