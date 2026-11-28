@@ -1,1 +1,177 @@
+* {
+    box-sizing: border-box;
+}
 
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.header {
+    padding: 25px 30px;
+    background-color: #198754;
+    color: #fff;
+}
+
+.header h1 {
+    margin: 0 0 8px;
+}
+
+.header p {
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    gap: 10px;
+    padding: 15px 30px;
+    background-color: #e9f5ee;
+}
+
+.navbar a {
+    padding: 10px 15px;
+    color: #198754;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.navbar a:hover {
+    background-color: #198754;
+    color: #fff;
+}
+
+.main {
+    padding: 25px 30px;
+    min-height: 300px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,
+table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #198754;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #198754;
+    color: #fff;
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.input {
+    margin-bottom: 18px;
+}
+
+.input label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.input input,
+.input select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.submit input {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #198754;
+    color: #fff;
+    cursor: pointer;
+}
+
+.footer {
+    padding: 18px 30px;
+    background-color: #f1f1f1;
+    text-align: center;
+    color: #666;
+}
+
+.footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .header,
+    .navbar,
+    .main {
+        padding: 18px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
